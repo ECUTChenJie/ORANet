@@ -1,0 +1,6 @@
+# Install the PyTorch build for your platform separately; see README.md.
+numpy==1.26.1
+opencv-python-headless>=4.8,<4.12
+scipy>=1.10,<1.16
+scikit-image>=0.21,<0.26
+h5py>=3.8,<4

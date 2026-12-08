@@ -1,0 +1,40 @@
+# Local Python environments and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local inputs and generated artifacts
+/data/
+/datasets/
+/runs/
+/predictions/
+/results/
+/outputs/
+/checkpoints/
+/logs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+*.mat
+*.h5
+*.hdf5
+*.jsonl
+*.csv
+*.zip
+*.tar
+*.gz
+
+# Local credentials and editor state
+.env
+.env.*
+*.pem
+*.key
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
