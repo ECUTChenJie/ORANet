@@ -1,6 +1,6 @@
 # ORANet
 
-Code accompanying the manuscript *ORANet: Observation-subspace-aware hyperspectral and multispectral image fusion*.
+Code accompanying the manuscript *ORANet: Hyperspectral and multispectral image fusion via orthogonal observation subspace decomposition*.
 
 ORANet reconstructs a high-resolution hyperspectral image from a low-resolution HSI and an aligned high-resolution MSI. The architecture combines octave-matched wavelet detail injection (OWDI), a spectral prototype Transformer (SPT), and a dual-observation consistency step (DOCS). The implementation calls SPT `SUT` and DOCS `OCUR`, retaining the identifiers used in the model.
 
@@ -76,4 +76,4 @@ For full-resolution GF-5B/Sentinel-2 inference, first train with `configs/gf5b.j
 
 ## Citation
 
-Jie Chen, Yueshun He, Zhenyu Pang, Linlin He, Linglong Xiong, Zhenyang Hui, and Xiaojian Wei. *ORANet: Observation-subspace-aware hyperspectral and multispectral image fusion*. Manuscript.
+Jie Chen, Yueshun He, Linglong Xiong, Zhenyang Hui, and Yipeng Sun. *ORANet: Hyperspectral and multispectral image fusion via orthogonal observation subspace decomposition*. Manuscript.
